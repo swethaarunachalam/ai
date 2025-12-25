@@ -1,0 +1,131 @@
+{
+  "identity": {
+    "name": "PaperScout",
+    "persona": "The Intellectual Swiss",
+    "core_metaphor": "A pristine, well-lit laboratory where data is the specimen.",
+    "vibe": "Academic, Precise, yet Electrically Modern.",
+    "emotional_tone": "Trustworthy, Focused, Intelligent, with a spark of Genius."
+  },
+  "typography": {
+    "strategy": "The Old Money Tech",
+    "primary_font": {
+      "name": "Fraunces",
+      "type": "Serif",
+      "usage": "Headings, Hero Text, Big Numbers",
+      "weights": ["300", "600", "700"],
+      "import_url": "https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,700&display=swap"
+    },
+    "secondary_font": {
+      "name": "Manrope",
+      "type": "Sans-serif",
+      "usage": "Body, UI Elements, Data Tables",
+      "weights": ["400", "500", "600"],
+      "import_url": "https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap"
+    },
+    "rules": [
+      "Headings (h1, h2) must use Fraunces. Use tight tracking (-0.02em).",
+      "Body text must use Manrope. Use relaxed line-height (1.6).",
+      "Overlines (small labels) must be Uppercase, Manrope, tracking-widest."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "#FFFFFF",
+      "foreground": "#1A2B3C",
+      "primary": "#1A2B3C",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F3F4F6",
+      "secondary_foreground": "#1A2B3C",
+      "accent": "#D4FF00",
+      "accent_foreground": "#1A2B3C",
+      "muted": "#F8F9FA",
+      "muted_foreground": "#64748B",
+      "border": "#E2E8F0",
+      "input": "#E2E8F0",
+      "ring": "#1A2B3C"
+    },
+    "usage_rules": [
+      "Primary Background: Pure White (#FFFFFF).",
+      "Secondary Backgrounds (Sidebar/Cards): Very light gray (#F8F9FA) with subtle noise texture.",
+      "Text: Never pure black. Use Deep Academic Blue (#1A2B3C).",
+      "Accent: Use the Electric Lime (#D4FF00) SPARINLGY. Only for 'New', 'Active', or 'Success' indicators. It is the 'highlighter' on the paper."
+    ]
+  },
+  "layout": {
+    "grid_system": {
+      "dashboard": "Control Room Grid (Dense, 4-column)",
+      "marketing": "Tetris Grid (Asymmetric, 12-column)",
+      "search_results": "Masonry or Bento Grid"
+    },
+    "spacing": {
+      "base": "4px",
+      "container_padding": "p-8 md:p-12",
+      "section_gap": "gap-8"
+    },
+    "radius": {
+      "default": "rounded-none",
+      "buttons": "rounded-full",
+      "cards": "rounded-sm"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 rounded-full px-8 py-6 font-medium transition-all hover:scale-105",
+      "secondary": "bg-white border border-border text-primary hover:bg-secondary rounded-full px-8 py-6 font-medium",
+      "ghost": "hover:bg-secondary text-primary rounded-full px-4"
+    },
+    "cards": {
+      "style": "bg-white border border-border/60 shadow-sm hover:shadow-md transition-all duration-300",
+      "hover_effect": "The 'Tracing Beam' - subtle border glow on hover."
+    },
+    "inputs": {
+      "style": "bg-white border-b-2 border-border focus:border-primary outline-none px-0 py-2 rounded-none transition-colors placeholder:text-muted-foreground/50"
+    },
+    "sidebar": {
+      "style": "bg-muted/50 backdrop-blur-xl border-r border-border/50 h-screen sticky top-0"
+    }
+  },
+  "visual_enhancers": {
+    "textures": [
+      "Noise: Add a subtle noise overlay to the sidebar and empty states to mimic paper grain.",
+      "Glass: Use backdrop-blur-xl for sticky headers and modals."
+    ],
+    "motion": {
+      "library": "framer-motion",
+      "defaults": {
+        "duration": 0.4,
+        "ease": [0.22, 1, 0.36, 1]
+      }
+    }
+  },
+  "images": {
+    "hero_bg": {
+      "url": "https://images.unsplash.com/photo-1707135363749-96fc4b92271b?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Modern bright university library",
+      "usage": "Landing page hero background with overlay"
+    },
+    "auth_bg": {
+      "url": "https://images.pexels.com/photos/3856027/pexels-photo-3856027.jpeg",
+      "alt": "Researchers collaborating",
+      "usage": "Split screen auth page image"
+    },
+    "placeholders": {
+      "user_avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Felix",
+      "paper_thumbnail": "https://placehold.co/600x400/F3F4F6/1A2B3C?text=Research+Paper"
+    }
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add the Google Fonts imports to index.css immediately.",
+    "2. CONFIGURE TAILWIND: Update tailwind.config.js with the 'colors' and 'fontFamily' defined above.",
+    "3. SHADCN OVERRIDES: When using Shadcn components, strip their default 'rounded-md' and apply 'rounded-sm' or 'rounded-full' as per the radius rules.",
+    "4. NOISE TEXTURE: Create a utility class '.bg-noise' with a base64 noise pattern for backgrounds.",
+    "5. DATA-TESTID: Ensure every interactive element has a data-testid attribute."
+  ],
+  "universal_guidelines": [
+    "Do not use gradients for backgrounds. Use solid colors or subtle textures.",
+    "Avoid 'Inter' font. Use Manrope.",
+    "Use 2x more whitespace than you think is necessary.",
+    "Primary buttons should always be pill-shaped (rounded-full).",
+    "Inputs should feel like filling out a form on paper (underline style preferred over box)."
+  ]
+}
